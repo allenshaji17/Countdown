@@ -46,11 +46,10 @@ function App() {
       <section className="closing"><div className="chapter-label"><span>04</span><i/> LOVE, HOPE & ALL THAT FOLLOWS</div><h2>Whatever<br/><em>tomorrow holds.</em></h2><div className="prose">{content.closing.map(p => <p key={p}>{p}</p>)}</div><p className="signature">Until then, one day at a time. ♡</p></section>
     </main><footer><a href="#beginning">our little forever</a><p>A little love. A little faith. A beautiful hope.</p></footer><Music/>
   </div>;
-  createRoot(document.getElementById('root')!).render(
+}
+createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <App />
     <Analytics />
   </React.StrictMode>
 );
-}
-createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);
